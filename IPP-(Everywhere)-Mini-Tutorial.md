@@ -208,7 +208,7 @@ To query the IPP capabilities of the newly started *`ippserver`* process faking 
 
 Has your *`ippsample ippfind`* command from above discovered IPP-capable printers in your network? Even some you didn't know about previously?
 
-This happened to two different friends of mine recently, after I had let them play with a preview version of my AppImage. One of them had bought his printer already three years ago. He was utterly shocked to learn that his printer could consume PDF files and that it supported IPP. Nobody at MediaMarkt had told him, and neither had it been advertised by the respective vendor. Which is a big, big shame... To me this is not so heavy a surprise, because MOST consumer printers which appeared on the market in the last few years already support PDF-direct and IPP printing (albeit maybe not to the fullest extend).
+This happened to two different friends of mine recently, after I had let them play with a preview version of my AppImage. One of them had bought his printer already three years ago. He was utterly shocked to learn that his printer could consume PDF files and that it supported IPP. Nobody at MediaMarkt had told him, and neither had it been advertised by the respective vendor. Which is a big, big shame... To me this is not so heavy a surprise, because MOST consumer printers which appeared on the market in the last few years already support PDF-direct and IPP printing (albeit maybe not to the fullest extend) -- but vendors almost never talk about it.
 
 You now know how to run the *`get-printer-attributes.test`* and *`get-printer-attributes-2.0.test`* queries against the respective IPP URIs of your devices. **Make use of them.** Test your printers!
 
