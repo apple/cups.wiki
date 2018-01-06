@@ -222,10 +222,6 @@ Let's make IPP Everywhere more popular!
 
 From here, you may already be able to start learning to "walk the IPP walk" on your own...  :-)
 
-Any questions or suggestions?
-Find me on Twitter: **[@pdfkungfoo](https://twitter.com/pdfkungfoo)**,
-or on StackOverflow: **[Kurt Pfeifle](https://stackoverflow.com/users/359307/kurt-pfeifle?tab=topactivity)**,
-or join the AppImage IRC channel on Freenode: **[#AppImage](webchat.freenode.net/?channels=appimage)**.
 
 ----
 <sup>(Tutorial written by Kurt Pfeifle in private capacity. Not endorsed by the PWG.)</sup>
