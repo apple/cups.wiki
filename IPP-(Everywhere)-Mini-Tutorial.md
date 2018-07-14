@@ -7,7 +7,7 @@ The newest incarnation of IPP, called *"[IPP Everywhere](http://www.pwg.org/ipp/
 
 How does this work? Simple:
 
-1. There are no longer any "proprietary" printer languages exclusive for a printer. IPP-enabled printers MUST support PDF as a print job spooling format. (Additionally, there's also "PWG Raster"...)
+1. There are no longer any "proprietary" printer languages exclusive for a printer. IPP-enabled printers MUST support PWG Raster and JPEG as print job spooling formats and MUST support PDF as a print job spooling format when the printer uses IPP/2.1 and IPP/2.2. (PDF support is optional for a printer using IPP/2.0).
    
 1. IPP-enabled printers are able to respond to queries investigating about their capabilities. (*Can they print duplex? Can they print in color? Do they support stapling? Have they paper with A3 dimensions loaded? How much ink do they have left?* etc.pp.)
 
